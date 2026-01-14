@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "ae106dee5846f3a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "2cd5b31ff4b26938",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "74b9c95f650129c8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CS 321/4.1 Introduction.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "38eb7266be57c18a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f12333a09253da81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2eaa9540614b9415",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "097050a91d3c803a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "bf18895a686d735e",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          },
+          {
+            "id": "93e937b124d8decb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 238.5
+  },
+  "right": {
+    "id": "0b55e1f36a4f1006",
+    "type": "split",
+    "children": [
+      {
+        "id": "392e312fbb47b890",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ddab92c8c1b23359",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "CS 321/4.1 Introduction.md",
+                "collapseAll": false,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "ae31368ead4525fd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "CS 321/4.1 Introduction.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "22ebb73c981a7992",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "f935c15735f2a6d0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "CS 321/4.1 Introduction.md"
+              }
+            }
+          },
+          {
+            "id": "99844749689edb92",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {}
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "workspaces:Manage workspace layouts": false
+    }
+  },
+  "active": "74b9c95f650129c8",
+  "lastOpenFiles": [
+    "CS 321/Appendix A.3 Combinational Logic.md",
+    "CS 321/4.2 Logic Design Conventions.md",
+    "CS 321/4.1 Introduction.md",
+    "4.3 Creating a Single Datapath.md",
+    "CS 321/00 - ToC.md",
+    "CS 321/Appendix A.2 Gates, Truth Tables, and Logic Equations.md",
+    "CS 321/img/Multiplexor.png",
+    "CS 321/img/Decoder.png",
+    "CS 321/1.3 Below Your Program.md",
+    "CS 321/1.2 Eight Great Ideas.md",
+    "CS 321/img/Gates.png",
+    "CS 321/3.6 Subword Parallelism.md",
+    "CS 321/3.5 Floating Point.md",
+    "CS 321/3.10 Fallacies and Pitfalls.md",
+    "CS 321/img/EdgeClockSameClock.png",
+    "CS 321/img/EdgeClock.png",
+    "CS 321/img/LEGv8ImplementationAdvanaced.png",
+    "CS 321/img/LEGv8Implementation.png",
+    "CS 321/img/FPAddHardware.png",
+    "CS 321/img/IEEEUnusual.png",
+    "CS 321/2.19 Summary.md",
+    "CS 321/2.10 LEGv8 Addressing for Wide Immediates and Addresses.md",
+    "CS 321/3.4 Division.md",
+    "CS 321/3.3 Multiplication.md",
+    "CS 321/img/DivHardwareRevised.png",
+    "CS 321/3.2 Addition and Subtraction.md",
+    "CS 321/2.7 Instructions for Making Decisions.md",
+    "CS 321/2.13 A C Sort Example to Put it All Together.md",
+    "CS 321/1.7 The Power Wall.md",
+    "CS 321/2.5 Representing Instructions in the Compiler.md",
+    "CS 321/2.14 Arrays vs Pointers.md",
+    "CS 321/1.6 Performance.md",
+    "CS 321/Exams/Exam 1.md",
+    "CS 321/1.8 Multiprocessors.md",
+    "CS 321/1.9  Benchmarks.md",
+    "CS 321/2.6 Logical Operations.md",
+    "CS 321/Exams",
+    "ECON 102/img",
+    "CS 321/img",
+    "CS 321/Assignments",
+    "CS 321",
+    "MIT Intro to Algorithms/img",
+    "MIT Intro to Algorithms",
+    "ECON 102",
+    "Chapter 9"
+  ]
+}

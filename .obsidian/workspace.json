@@ -1,0 +1,246 @@
+{
+  "main": {
+    "id": "ae106dee5846f3a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "952643e828236eca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a861a624b1d1b56",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "38eb7266be57c18a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f12333a09253da81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2eaa9540614b9415",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "097050a91d3c803a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:CS4740",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "93e937b124d8decb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 237.5
+  },
+  "right": {
+    "id": "0b55e1f36a4f1006",
+    "type": "split",
+    "children": [
+      {
+        "id": "392e312fbb47b890",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ddab92c8c1b23359",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "MATH 4240 Intro to High Performance Computing/Lecture 22 - Iterative Methods for Solving Linear Systems.md",
+                "collapseAll": false,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Lecture 22 - Iterative Methods for Solving Linear Systems"
+            }
+          },
+          {
+            "id": "ae31368ead4525fd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "MATH 4240 Intro to High Performance Computing/Lecture 22 - Iterative Methods for Solving Linear Systems.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Lecture 22 - Iterative Methods for Solving Linear Systems"
+            }
+          },
+          {
+            "id": "22ebb73c981a7992",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f935c15735f2a6d0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "MATH 4240 Intro to High Performance Computing/Lecture 22 - Iterative Methods for Solving Linear Systems.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Lecture 22 - Iterative Methods for Solving Linear Systems"
+            }
+          },
+          {
+            "id": "99844749689edb92",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          },
+          {
+            "id": "11b12557aa110205",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 482.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "callout-manager:Insert Callout": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "2a861a624b1d1b56",
+  "lastOpenFiles": [
+    "CS 3270 Advanced Programming Techniques/Lecture 04 - C.md",
+    "Untitled.md",
+    "CS 3520 Intro to Operating Systems/Lecture 15 - Locks.md",
+    "CS 3520 Intro to Operating Systems/Lecture 14 - Thread API.md",
+    "CS 3520 Intro to Operating Systems/01 - ToC.md",
+    "CS 3420 Principles of Programming Languages/Lecture 18 -.md",
+    "CS 3270 Advanced Programming Techniques/01 - ToC.md",
+    "CS 3270 Advanced Programming Techniques/Lecture 03 - Commands and Hello C.md",
+    "CS 3110 Intro to the Design and Analysis of Algorithms/01 - ToC.md",
+    "CS 3110 Intro to the Design and Analysis of Algorithms/Exam 1 Recitation Problems.md",
+    "CS 4740 Intro to Machine Learning/Lecture 02 - Types of Machine Learning.md",
+    "CS 3210 Intro to Computer Architecture/1.2 Eight Great Ideas.md",
+    "CS 3210 Intro to Computer Architecture/4.3 Building a Datapath.md",
+    "CS 3210 Intro to Computer Architecture/4.2 Logic Design Conventions.md",
+    "CS 3210 Intro to Computer Architecture/4.4 A Simple Implementation Scheme.md",
+    "CS 3210 Intro to Computer Architecture/4.5 An Overview of Pipelining.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 22 - Exponential Distribution.md",
+    "MATH 4240 Intro to High Performance Computing/Lecture 11 - More on Pointers, Makefiles, and Linked Lists.md",
+    "MATH 4240 Intro to High Performance Computing/Lecture 10 - Review of Pointers, Structs in C, Header Files & Compiling Multiple Files.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 27 - Markov Chains.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Quick Notes/Matrix Multiplication.md",
+    "STAT 3300 Probability and Stats for Comp Sci/01 - ToC.md",
+    "ECON 1020 Principles of Macroeconomics/Chapter 6.md",
+    "01 - Table of Contents of Table of Contents.md",
+    "CS 3520 Intro to Operating Systems/Lecture 03 - Limited Direct Execution.md",
+    "CS 3520 Intro to Operating Systems/Lecture 02 - Process API.md",
+    "CS 3210 Intro to Computer Architecture/00 - Textbook.pdf",
+    "PHYS 2320 Intro to Classical Physics II",
+    "MATH 4810 Numerical Methods for Differential Equations",
+    "CS 5720 Principles of Artificial Intelligence",
+    "CS 5180 Intro to Computational Geometry",
+    "CS 4020 Senior Design",
+    "MATH 4240 Intro to High Performance Computing/img/cj2dresidual.png",
+    "MATH 4240 Intro to High Performance Computing/img/cj2d659iterlines.png",
+    "MATH 4240 Intro to High Performance Computing/img/cj2d659iter.png",
+    "MATH 4240 Intro to High Performance Computing/img/cj2d0iter.png",
+    "MATH 4240 Intro to High Performance Computing/img/cgresidual.png",
+    "MATH 4240 Intro to High Performance Computing/img/cg49iter.png",
+    "MATH 4240 Intro to High Performance Computing/img/cg0iter.png",
+    "MATH 4240 Intro to High Performance Computing/img/steepdestdescent.png",
+    "MATH 4240 Intro to High Performance Computing/img/finitedifferencemethod.png",
+    "MATH 4240 Intro to High Performance Computing/img/1dpassivetransport10.png",
+    "MATH 4240 Intro to High Performance Computing/img",
+    "MATH 4240 Intro to High Performance Computing/code/PlotPoly.py",
+    "MATH 4240 Intro to High Performance Computing/code/legendre.c",
+    "MATH 4240 Intro to High Performance Computing/code",
+    "Untitled.canvas"
+  ]
+}

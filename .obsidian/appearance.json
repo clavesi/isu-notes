@@ -1,0 +1,9 @@
+{
+  "accentColor": "",
+  "cssTheme": "AnuPpuccin",
+  "translucency": false,
+  "enabledCssSnippets": [
+    "lists",
+    "no_table_line_break"
+  ]
+}

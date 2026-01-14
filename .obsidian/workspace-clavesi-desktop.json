@@ -1,0 +1,248 @@
+{
+  "main": {
+    "id": "ae106dee5846f3a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "5a660a41931ecdd2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e11fa46eb9e854b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CS 3520 Intro to Operating Systems/Lecture 28 - Basic of Cryptography.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lecture 28 - Basic of Cryptography"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "38eb7266be57c18a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f12333a09253da81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2eaa9540614b9415",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "097050a91d3c803a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "AFS",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "93e937b124d8decb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 237.5
+  },
+  "right": {
+    "id": "0b55e1f36a4f1006",
+    "type": "split",
+    "children": [
+      {
+        "id": "392e312fbb47b890",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ddab92c8c1b23359",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "CS 3520 Intro to Operating Systems/Lecture 09 - Segmentation.md",
+                "collapseAll": false,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Lecture 09 - Segmentation"
+            }
+          },
+          {
+            "id": "ae31368ead4525fd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "CS 3630 Database Management Systems/Lecture 05 - ER Relation Mapping.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Lecture 05 - ER Relation Mapping"
+            }
+          },
+          {
+            "id": "22ebb73c981a7992",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f935c15735f2a6d0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "CS 3630 Database Management Systems/Lecture 05 - ER Relation Mapping.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Lecture 05 - ER Relation Mapping"
+            }
+          },
+          {
+            "id": "99844749689edb92",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          },
+          {
+            "id": "11b12557aa110205",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "callout-manager:Insert Callout": false
+    }
+  },
+  "active": "097050a91d3c803a",
+  "lastOpenFiles": [
+    "CS 3520 Intro to Operating Systems/Lecture 27 - Basic Security.md",
+    "CS 3520 Intro to Operating Systems/Lecture 26 - Virtual Machine.md",
+    "CS 3520 Intro to Operating Systems/Lecture 25 - Flash-based Solid State Drives.md",
+    "CS 3520 Intro to Operating Systems/Lecture 24 - Crash Consistency.md",
+    "CS 3520 Intro to Operating Systems/Lecture 23 - Fast File System.md",
+    "CS 3520 Intro to Operating Systems/Lecture 22 - File System Implementation.md",
+    "CS 3520 Intro to Operating Systems/img/vsfsblockallocation.png",
+    "CS 3520 Intro to Operating Systems/Lecture 21 - Files and Directories.md",
+    "CS 3520 Intro to Operating Systems/Lecture 20 - HDD.md",
+    "CS 3520 Intro to Operating Systems/Lecture 19 - IO Devices.md",
+    "CS 3520 Intro to Operating Systems/Lecture 18 - Deadlock.md",
+    "CS 3520 Intro to Operating Systems/Lecture 17 - Semaphores.md",
+    "CS 3520 Intro to Operating Systems/Lecture 16 - Condition Variable.md",
+    "CS 3520 Intro to Operating Systems/Lecture 15 - Locks.md",
+    "CS 3520 Intro to Operating Systems/Lecture 14 - Thread API.md",
+    "CS 3520 Intro to Operating Systems/Lecture 13 - Concurrency.md",
+    "CS 3520 Intro to Operating Systems/Lecture 12 - Swap Policies.md",
+    "CS 3520 Intro to Operating Systems/Lecture 11 - Swap Mechanism.md",
+    "CS 3520 Intro to Operating Systems/Lecture 10 - Translation Look-aside Buffer.md",
+    "CS 3520 Intro to Operating Systems/Lecture 09 - Paging.md",
+    "CS 3520 Intro to Operating Systems/Lecture 08 - Segmentation.md",
+    "CS 3520 Intro to Operating Systems/Lecture 07 - Address Spaces and Address Translation.md",
+    "CS 3520 Intro to Operating Systems/Lecture 06 - Fair Scheduling (CFS).md",
+    "CS 3520 Intro to Operating Systems/Lecture 05 - Multi-Level Feedback Queue.md",
+    "CS 3520 Intro to Operating Systems/Lecture 04 - Scheduling.md",
+    "CS 3520 Intro to Operating Systems/Lecture 03 - Limited Direct Execution.md",
+    "CS 3520 Intro to Operating Systems/Lecture 02 - Process API.md",
+    "CS 3420 Principles of Programming Languages/img",
+    "Excalidraw",
+    "CS 3630 Database Management Systems/img/serialscheduler.png",
+    "CS 3630 Database Management Systems/img/completeschedule.png",
+    "CS 3520 Intro to Operating Systems/img/systemandnetworkthreats.png",
+    "CS 3520 Intro to Operating Systems/img/virtualmachinevscontainer.png",
+    "CS 3520 Intro to Operating Systems/img/memoryvirtualizationvirtualization.png",
+    "CS 3520 Intro to Operating Systems/img/vmtraphandler.png",
+    "CS 3520 Intro to Operating Systems/img/vmmtiers.png",
+    "CS 3520 Intro to Operating Systems/img/cloudcomputinghierarchy.png",
+    "CS 3630 Database Management Systems/img/btreeinsertexample1.png",
+    "Untitled.canvas",
+    "CS 3520 Intro to Operating Systems/img",
+    "CS 3630 Database Management Systems/img",
+    "CS 3630 Database Management Systems",
+    "CS 3520 Intro to Operating Systems",
+    "CS 3420 Principles of Programming Languages",
+    "MATH 3170 Theory of Linear Algebra",
+    "MATH 3500 Number Theory",
+    "STAT 3300 Probability and Stats for Comp Sci/Homework 1 Questions.pdf"
+  ]
+}

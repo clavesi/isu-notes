@@ -1,0 +1,205 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#CS321  ",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "tag:#Korean  ",
+      "color": {
+        "a": 1,
+        "rgb": 14069084
+      }
+    },
+    {
+      "query": "tag:#French  ",
+      "color": {
+        "a": 1,
+        "rgb": 6970582
+      }
+    },
+    {
+      "query": "tag:#ECON102  ",
+      "color": {
+        "a": 1,
+        "rgb": 6084188
+      }
+    },
+    {
+      "query": "tag:#CS230  ",
+      "color": {
+        "a": 1,
+        "rgb": 6084269
+      }
+    },
+    {
+      "query": "tag:#CS311  ",
+      "color": {
+        "a": 1,
+        "rgb": 6073814
+      }
+    },
+    {
+      "query": "tag:#CS327  ",
+      "color": {
+        "a": 1,
+        "rgb": 6053078
+      }
+    },
+    {
+      "query": "tag:#MATH265  ",
+      "color": {
+        "a": 1,
+        "rgb": 11361494
+      }
+    },
+    {
+      "query": "tag:#CS228  ",
+      "color": {
+        "a": 1,
+        "rgb": 3035284
+      }
+    },
+    {
+      "query": "tag:#ENGL314  ",
+      "color": {
+        "a": 1,
+        "rgb": 8267302
+      }
+    },
+    {
+      "query": "tag:#STAT330  ",
+      "color": {
+        "a": 1,
+        "rgb": 14069084
+      }
+    },
+    {
+      "query": "tag:#CS3520  ",
+      "color": {
+        "a": 1,
+        "rgb": 11657298
+      }
+    },
+    {
+      "query": "tag:#CS3630  ",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
+    },
+    {
+      "query": "tag:#CS3420  ",
+      "color": {
+        "a": 1,
+        "rgb": 5431473
+      }
+    },
+    {
+      "query": "tag:#MATH3170",
+      "color": {
+        "a": 1,
+        "rgb": 5419488
+      }
+    },
+    {
+      "query": "tag:#MATH3500 ",
+      "color": {
+        "a": 1,
+        "rgb": 5395168
+      }
+    },
+    {
+      "query": "tag:#MATH4240  ",
+      "color": {
+        "a": 1,
+        "rgb": 5395168
+      }
+    },
+    {
+      "query": "tag:#MATH3010  ",
+      "color": {
+        "a": 1,
+        "rgb": 5395121
+      }
+    },
+    {
+      "query": "tag:#CS4740  ",
+      "color": {
+        "a": 1,
+        "rgb": 8139057
+      }
+    },
+    {
+      "query": "tag:#CS3310  ",
+      "color": {
+        "a": 1,
+        "rgb": 4231630
+      }
+    },
+    {
+      "query": "tag:#PHYS2310  ",
+      "color": {
+        "a": 1,
+        "rgb": 1347657
+      }
+    },
+    {
+      "query": "tag:#CS4020  ",
+      "color": {
+        "a": 1,
+        "rgb": 7148968
+      }
+    },
+    {
+      "query": "tag:#CS5180  ",
+      "color": {
+        "a": 1,
+        "rgb": 12901140
+      }
+    },
+    {
+      "query": "tag:#CS5720  ",
+      "color": {
+        "a": 1,
+        "rgb": 5066368
+      }
+    },
+    {
+      "query": "tag:#MATH4810  ",
+      "color": {
+        "a": 1,
+        "rgb": 2081147
+      }
+    },
+    {
+      "query": "tag:#PHYS2320  ",
+      "color": {
+        "a": 1,
+        "rgb": 7638804
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 0.993229166666667,
+  "lineSizeMultiplier": 1.04427083333333,
+  "collapse-forces": false,
+  "centerStrength": 0.895833333333333,
+  "repelStrength": 18.125,
+  "linkStrength": 1,
+  "linkDistance": 96,
+  "scale": 0.13563862627830336,
+  "close": false
+}

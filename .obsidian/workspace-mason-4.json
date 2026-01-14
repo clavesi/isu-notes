@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "ae106dee5846f3a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "98d7aec997d20a58",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cca4adc7976b81b4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_Personal/DSA/DSA with C(++)/04 - Array vs Linked List.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "38eb7266be57c18a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f12333a09253da81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2eaa9540614b9415",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "097050a91d3c803a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "two's co",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "93e937b124d8decb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 242.5
+  },
+  "right": {
+    "id": "0b55e1f36a4f1006",
+    "type": "split",
+    "children": [
+      {
+        "id": "392e312fbb47b890",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ddab92c8c1b23359",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "_Personal/DSA/DSA with C(++)/04 - Array vs Linked List.md",
+                "collapseAll": false,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "ae31368ead4525fd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "_Personal/DSA/DSA with C(++)/04 - Array vs Linked List.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "22ebb73c981a7992",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false
+              }
+            }
+          },
+          {
+            "id": "f935c15735f2a6d0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "_Personal/DSA/DSA with C(++)/04 - Array vs Linked List.md"
+              }
+            }
+          },
+          {
+            "id": "99844749689edb92",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {}
+            }
+          },
+          {
+            "id": "11b12557aa110205",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              }
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-excalidraw-plugin:Create new drawing": false,
+      "callout-manager:Insert Callout": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "cca4adc7976b81b4",
+  "lastOpenFiles": [
+    "_Personal/DSA/DSA with C(++)/02 - Lists as an ADT.md",
+    "_Personal/DSA/DSA with C(++)/01 - Intro.md",
+    "_Personal/MIT Intro to Algorithms/Data Structures and Dynamic Arrays.md",
+    "_Personal/DSA/DSA with C(++)/03 - Linked Lists.md",
+    "CS 2280 Intro to Data Structures/01 - ToC.md",
+    "CS 2300 Discrete Math/01 - ToC.md",
+    "CS 2300 Discrete Math",
+    "CS 3110 Intro to the Design and Analysis of Algorithms/01 - ToC.md",
+    "CS 3110 Intro to the Design and Analysis of Algorithms",
+    "MATH 2650 Calculus III/01 - ToC.md",
+    "MATH 2650 Calculus III",
+    "_Personal/DSA/DSA with C(++)/04 - Array vs Linked List.md",
+    "_Personal/DSA/DSA with C(++)",
+    "_Personal/MIT Intro to Algorithms/img/bounds.jpg",
+    "_Personal/Language/(한국인) Korean/Words.md",
+    "_Personal/Language/(한국인) Korean/Notes.md",
+    "_Personal/Language/(한국인) Korean/Keyboard.md",
+    "_Personal/Language/(한국인) Korean/Alphabet.md",
+    "_Personal/Language/(한국인) Korean/0.0 Table of Contents.md",
+    "_Personal/Language/(Français) French/French Orthography.md",
+    "_Personal/Language/(Français) French/0.0 Table of Contents.md",
+    "_Personal/MIT Intro to Algorithms/img",
+    "_Personal/MIT Intro to Algorithms/Introduction.md",
+    "_Personal/Language/_remotely-save-metadata-on-remote.json",
+    "_Personal/Language/(한국인) Korean",
+    "_Personal/Language/(Français) French",
+    "_Personal/Programming Languages",
+    "_Personal/MIT Intro to Algorithms",
+    "CS 3270 Advanced Programming Techniques/01 - ToC.md",
+    "ECON 1020 Principles of Macroeconomics/img/short-run-phillips.png",
+    "ECON 1020 Principles of Macroeconomics/img/long-run-phillips.png",
+    "ECON 1020 Principles of Macroeconomics/img/surprise-inflation.png",
+    "ECON 1020 Principles of Macroeconomics/img/long-run-movement.png",
+    "ECON 1020 Principles of Macroeconomics/img/credible-inflation.png",
+    "ECON 1020 Principles of Macroeconomics/img/Moldovokia.png",
+    "ECON 1020 Principles of Macroeconomics/img/TeaCoffee.PNG",
+    "ECON 1020 Principles of Macroeconomics/img/NorthlandGDP.png",
+    "ECON 1020 Principles of Macroeconomics/img/FG_24_005.png",
+    "ECON 1020 Principles of Macroeconomics/Midterm 2.md",
+    "ECON 1020 Principles of Macroeconomics/Midterm Final.md",
+    "ECON 1020 Principles of Macroeconomics/Table of Contents.md",
+    "ECON 1020 Principles of Macroeconomics/Chapter 9.md",
+    "ECON 1020 Principles of Macroeconomics/Midterm 1.md",
+    "ECON 1020 Principles of Macroeconomics/Midterm 3.md",
+    "ECON 1020 Principles of Macroeconomics/Chapter 5.md",
+    "ECON 1020 Principles of Macroeconomics/Chapter 6.md"
+  ]
+}

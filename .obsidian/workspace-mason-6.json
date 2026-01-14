@@ -1,0 +1,257 @@
+{
+  "main": {
+    "id": "ae106dee5846f3a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "7d0403d91d4f7072",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "12b9a3e8106e3244",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "STAT 3300 Probability and Stats for Comp Sci/Lecture 31 - Descriptive Statistics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lecture 31 - Descriptive Statistics"
+            }
+          },
+          {
+            "id": "ae3cd48671374379",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "STAT 3300 Probability and Stats for Comp Sci/Lecture 32 - Graphics and Visualizing Data.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lecture 32 - Graphics and Visualizing Data"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "38eb7266be57c18a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f12333a09253da81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2eaa9540614b9415",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "097050a91d3c803a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "93e937b124d8decb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 237.5,
+    "collapsed": true
+  },
+  "right": {
+    "id": "0b55e1f36a4f1006",
+    "type": "split",
+    "children": [
+      {
+        "id": "392e312fbb47b890",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ddab92c8c1b23359",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "STAT 3300 Probability and Stats for Comp Sci/Lecture 27 - Markov Chains.md",
+                "collapseAll": false,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Lecture 27 - Markov Chains"
+            }
+          },
+          {
+            "id": "ae31368ead4525fd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "STAT 3300 Probability and Stats for Comp Sci/Lecture 27 - Markov Chains.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Lecture 27 - Markov Chains"
+            }
+          },
+          {
+            "id": "22ebb73c981a7992",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f935c15735f2a6d0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "STAT 3300 Probability and Stats for Comp Sci/Lecture 27 - Markov Chains.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Lecture 27 - Markov Chains"
+            }
+          },
+          {
+            "id": "99844749689edb92",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          },
+          {
+            "id": "11b12557aa110205",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "callout-manager:Insert Callout": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
+    }
+  },
+  "active": "ae3cd48671374379",
+  "lastOpenFiles": [
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 31 - Descriptive Statistics.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 32 - Graphics and Visualizing Data.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 33 - Parameter Estimation.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 19 - Joint Distribution (two discrete random variables).md",
+    "STAT 3300 Probability and Stats for Comp Sci/01 - ToC.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 23 - Gamma Distribution.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 22 - Exponential Distribution.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 18 - Discrete Distributions Poisson Distribution.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 29 - Poisson Process.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 14 - Expected Value and Variance.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 28 - Steady-State Markov Chain.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 27 - Markov Chains.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Quick Notes/Matrix Multiplication.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 26 - Stochastic Process Introduction.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 30 - Introduction to Statistics.md",
+    "STAT 3300 Probability and Stats for Comp Sci/img/scatterplots.png",
+    "STAT 3300 Probability and Stats for Comp Sci/img/boxplots2.png",
+    "STAT 3300 Probability and Stats for Comp Sci/img/boxplots.png",
+    "STAT 3300 Probability and Stats for Comp Sci/img/histogram_smoothing.png",
+    "Excalidraw/Drawing 2024-10-11 13.38.27.excalidraw.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 17 - Discrete Distributions Geometric Distribution.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 16 - Discrete Distributions Binomial Distribution.md",
+    "Untitled.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 04 - Assigning Probabilities.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Quick Notes",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 25 - Central Limit Theorem.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 24 - Normal Distribution.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 21 - Uniform Distribution.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 20 - Continuous Random Variables.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 08 - Conditional Probability.md",
+    "STAT 3300 Probability and Stats for Comp Sci/Lecture 15 - Discrete Distributions Bernoulli Distribution.md",
+    "Excalidraw",
+    "STAT 3300 Probability and Stats for Comp Sci/img/normalzless35.png",
+    "STAT 3300 Probability and Stats for Comp Sci/img/cdfpdfexample.png",
+    "STAT 3300 Probability and Stats for Comp Sci/img/validpdfexample.png",
+    "STAT 3300 Probability and Stats for Comp Sci/img/precisionvsaccuracy.jpg",
+    "STAT 3300 Probability and Stats for Comp Sci/img/cdf die roll.png",
+    "STAT 3300 Probability and Stats for Comp Sci/img/rv_definition.png",
+    "STAT 3300 Probability and Stats for Comp Sci/Homework 1 Questions.pdf",
+    "STAT 3300 Probability and Stats for Comp Sci/img",
+    "CS 3110 Intro to the Design and Analysis of Algorithms/00 - Textbook.pdf",
+    "Untitled",
+    "STAT 3300 Probability and Stats for Comp Sci",
+    "CS 2300 Discrete Math",
+    "CS 3110 Intro to the Design and Analysis of Algorithms",
+    "MATH 2650 Calculus III"
+  ]
+}
